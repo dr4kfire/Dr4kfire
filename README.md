@@ -20,5 +20,4 @@ things I probably shouldn't be poking at.
 - 📺 [YouTube](https://www.youtube.com/@Dr4kfire) - devlogs
 - 🦋 [Bluesky](https://bsky.app/profile/catnip.monster) - catnip.monster
 - 🕸️ [Tumblr](https://dr4kfire.tumblr.com) - dr4kfire
-- 💬 [Discord]()
-- 📧 [Email](mailto:your-email@example.com)
+- 📧 [Email](mailto:dr4kfire@proton.me)
