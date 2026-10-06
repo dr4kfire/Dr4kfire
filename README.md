@@ -1,40 +1,24 @@
-Hi there! 👋 
+# Hi, I'm catnip 👋
 
-**I'm catnip, a 17-year-old game developer from Poland. I build games with Godot and experiment with embedded systems and cybersecurity!**
+Game developer from Poland. Mostly Godot, sometimes firmware, occasionally
+things I probably shouldn't be poking at.
 
-<table border="0">
-    <tbody style="border: none;">
-        <!-- Row 1: Featured Games -->
-        <tr style="border: none;">
-            <td style="border: none; text-align: center;">
-                <a href="https://itch.io/jam/gmtk-2024/rate/2897148">
-                    <img src="images/scalar.png" alt="Scalar" width="120" height="120">
-                </a>
-            </td>
-            <td style="border: none; text-align: center;">
-                <a href="https://dr4kfire.itch.io/dodge">
-                    <img src="images/dodge.png" alt="Dodge" width="120" height="120">
-                </a>
-            </td>
-            <td style="border: none; text-align: center;">
-                <a href="https://github.com/Dr4kfire/portfolio-website">
-                    <img src="images/portfolio_cover.png" alt="Portfolio" width="120" height="120">
-                </a>
-            </td>
-            <td style="border: none; text-align: center;">
-                <a href="https://github.com/Dr4kfire/mp3-player">
-                    <img src="images/mp3player_cover.png" alt="MP3 Player" width="120" height="120">
-                </a>
-            </td>
-        </tr>
-    </tbody>
-</table>
+### Games
 
-### 🔗 Let's Connect
+| Scalar | Dodge |
+|:---:|:---:|
+| ![Scalar](images/scalar.png) | ![Dodge](images/dodge.png) |
+| [itch.io](https://dr4kfire.itch.io/scalar) | [itch.io](https://dr4kfire.itch.io/dodge) |
 
-- 🎮 Check out my games on [Itch.io](https://dr4kfire.itch.io)
-- 💬 Reach out: [Email](mailto:your.email@example.com)
-- 🐦 Follow me on [Twitter](https://x.com/Dr4kfire) or [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN)
-- 📺 Game dev content on [YouTube](https://www.youtube.com/@Dr4kfire)
+### Tools
 
-Enjoy! 😄
+`Godot 4` · `GDScript` · `C` · `C++` · `Kotlin` · `Python` · `Linux` · `Fedora`
+
+### Elsewhere
+
+- 🎮 [itch.io](https://dr4kfire.itch.io) - dr4kfire
+- 📺 [YouTube](https://www.youtube.com/@Dr4kfire) - devlogs
+- 🦋 [Bluesky](https://bsky.app/profile/catnip.monster) - catnip.monster
+- 🕸️ [Tumblr](https://dr4kfire.tumblr.com) - dr4kfire
+- 💬 [Discord]()
+- 📧 [Email](mailto:your-email@example.com)
