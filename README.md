@@ -12,7 +12,7 @@ things I probably shouldn't be poking at.
 
 ### Tools
 
-`Godot 4` · `GDScript` · `C` · `C++` · `Kotlin` · `Python` · `Linux` · `Fedora`
+`Godot 4` · `GDScript` · `C` · `C++` · `Kotlin` · `Python` · `Linux`
 
 ### Elsewhere
 
