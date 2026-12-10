@@ -1,7 +1,6 @@
 # Hi, I'm catnip 👋
 
-Game developer from Poland. Mostly Godot, sometimes firmware, occasionally
-things I probably shouldn't be poking at.
+Game developer from Poland. Mostly Godot, sometimes firmware, and other stuff.
 
 ### Games
 
